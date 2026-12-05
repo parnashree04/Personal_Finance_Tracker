@@ -44,10 +44,12 @@ if (
 
 /* Find category ID */
 $category_stmt = $conn->prepare(
-    "SELECT id FROM categories WHERE name = ? LIMIT 1"
+    "SELECT id FROM categories
+     WHERE user_id = ? AND name = ? AND type = ?
+     LIMIT 1"
 );
 
-$category_stmt->bind_param("s", $category);
+$category_stmt->bind_param("iss", $user_id, $category, $type);
 $category_stmt->execute();
 
 $category_result = $category_stmt->get_result();

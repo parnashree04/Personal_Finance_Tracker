@@ -44,7 +44,7 @@ $stmt = $conn->prepare(
 );
 
 $stmt->bind_param(
-    "sddssi",
+    "sddsii",
     $goal_name,
     $target_amount,
     $current_amount,

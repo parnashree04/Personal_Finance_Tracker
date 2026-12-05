@@ -1,3 +1,42 @@
+
+# Node.js dependencies
 node_modules/
-.env
+
+# Build outputs
 dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Cache files
+.cache/
+.vite/
+coverage/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local database backups
+*.bak
+*.dump
+database/backups/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Local database configuration
+/config/database.local.php
