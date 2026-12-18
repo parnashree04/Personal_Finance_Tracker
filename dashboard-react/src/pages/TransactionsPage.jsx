@@ -300,8 +300,7 @@ const groupedTransactions = filteredTransactions.reduce((groups, transaction) =>
                       <th>Category</th>
                       <th>Date</th>
                       <th>Amount</th>
-                      {/* <th>Actions</th>
-                      <th>Actions</th> */}
+                      <th style={{ textAlign: "center" }}>Actions</th>
                     </tr>
                   </thead>
 
@@ -332,6 +331,7 @@ const groupedTransactions = filteredTransactions.reduce((groups, transaction) =>
                           {tx.type === 'income' ? '+' : '-'}₹{tx.amount}
                         </td>
                         <td>
+                          <div className="transaction-actions">
                           <button
                             className="btn-edit-transaction"
                             onClick={() => {
@@ -349,8 +349,7 @@ const groupedTransactions = filteredTransactions.reduce((groups, transaction) =>
                           >
                             Edit
                           </button>
-                        </td>
-                        <td>
+                      
                           <button
                           className='btn-delete-transaction'
                           onClick={async () => {
@@ -379,10 +378,8 @@ const groupedTransactions = filteredTransactions.reduce((groups, transaction) =>
                               if (result.success) {
                                 alert('Transaction deleted successfully!');
 
-                                setTransactions(
-                                  transactions.filter(
-                                    (transaction) => transaction.id !== tx.id
-                                  )
+                                setTransactions((prev) =>
+                                  prev.filter((transaction) => transaction.id !== tx.id)
                                 );
                               }else{
                                 alert(result.message);
@@ -395,6 +392,7 @@ const groupedTransactions = filteredTransactions.reduce((groups, transaction) =>
                           >
                             Delete
                           </button>
+                          </div>
                         </td>
 
                       </tr>
