@@ -178,3 +178,34 @@ Further security testing is required before public deployment.
 ## Project Status
 
 The application is configured for local development. The React production build has been successfully generated. Additional functional testing, security improvements and performance optimization are recommended before production deployment.
+
+## Application Screenshots
+
+The following screenshots demonstrate the main features and user interface of FloStack.
+
+### 1. Dashboard
+![FloStack Dashboard](screenshots/Dashboard.png)
+
+### 2. Transactions
+![Transactions Page](screenshots/Transactions_Page.png)
+
+### 3. Adding a Transaction
+![Adding Transaction](screenshots/Adding_Transaction.png)
+
+### 4. Savings Goals
+![Savings Goals](screenshots/Savings_goals.png)
+
+### 5. Savings Goal Records
+![Savings Goal Records](screenshots/Savings_Goal_Records.png)
+
+### 6. Reports
+![Reports Page](screenshots/Reports_Page.png)
+
+### 7. User Profile
+![Profile Page](screenshots/Profile_page.png)
+
+### 8. Settings
+![Settings Page](screenshots/Settings_Page.png)
+
+### 9. Dark Mode
+![Dark Mode](screenshots/Dark_Mode.png)
