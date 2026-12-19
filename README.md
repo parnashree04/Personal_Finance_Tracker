@@ -1,17 +1,62 @@
 # FloStack — Personal Finance Tracker
 
-FloStack is a web-based personal finance management application designed to help users track income, expenses, transactions and savings goals through an interactive dashboard.
+FloStack is a full-stack personal finance management application that helps users track income, expenses, transactions and savings goals through an interactive dashboard. It combines a React.js frontend with PHP APIs and a MySQL/MariaDB database.
 
 ## Features
 
-- User registration and authentication
+- Home page with navigation to Login and Sign Up
+- User registration (Sign Up) and Login authentication
 - User profile management
 - Income and expense tracking
-- Transaction management
+- Add, edit and delete transactions with a dedicated Actions column
 - Financial dashboard and charts
 - Savings goal management
 - Financial reporting and PDF export
 - Persistent database storage
+- Light and dark mode
+
+## Application Screenshots
+
+### Home Page
+
+![FloStack Home Page](screenshots/Home_Page.png)
+
+### Login and Sign Up
+
+| Login | Sign Up |
+| --- | --- |
+| ![Login Page](screenshots/Login_Page.png) | ![Sign Up Page](screenshots/Signup_Page.png) |
+
+### Dashboard
+
+![FloStack Dashboard](screenshots/Dashboard.png)
+
+### Key Features
+
+| Transactions | Adding a Transaction |
+| --- | --- |
+| ![Transactions Page](screenshots/Transactions_Page.png) | ![Adding Transaction](screenshots/Adding_Transaction.png) |
+| **Savings Goals** | **Savings Goal Records** |
+| ![Savings Goals](screenshots/Savings_goals.png) | ![Savings Goal Records](screenshots/Savings_Goal_Records.png) |
+| **Financial Reports** | **Dark Mode** |
+| ![Reports Page](screenshots/Reports_Page.png) | ![Dark Mode](screenshots/Dark_Mode.png) |
+
+<details>
+<summary>View user profile and settings</summary>
+
+| User Profile | Settings |
+| --- | --- |
+| ![Profile Page](screenshots/Profile_page.png) | ![Settings Page](screenshots/Settings_Page.png) |
+
+</details>
+
+## Recent Updates
+
+- Added a dedicated Actions column to the transaction table.
+- Grouped and centered Edit and Delete buttons.
+- Updated the transaction deletion logic to use the latest React state.
+- Added Home, Login and Sign Up page previews.
+- Added screenshots of the dashboard and other application features.
 
 ## Technology Stack
 
@@ -26,6 +71,7 @@ FloStack is a web-based personal finance management application designed to help
 | MySQL / MariaDB | Database management |
 | XAMPP | Local development environment |
 | Node.js and npm | JavaScript dependency management |
+| jsPDF | PDF report generation |
 | Git and GitHub | Version control |
 
 ## Project Structure
@@ -57,6 +103,7 @@ Personal_Finance_Tracker/
 │   ├── DATABASE.md
 │   └── SETUP.md
 ├── profile/
+├── screenshots/
 ├── .gitignore
 ├── index.php
 ├── package.json
@@ -95,11 +142,11 @@ Open phpMyAdmin:
 http://localhost/phpmyadmin/
 ```
 
-Import `database/schema.sql` into a fresh database environment.
+Import `database/schema.sql` into a fresh database environment. Back up an existing database before re-importing the schema.
 
 ### 4. Database configuration
 
-Create the local configuration file:
+If the local configuration file does not already exist, create it from the example:
 
 ```powershell
 Copy-Item config/database.example.php config/database.local.php
@@ -179,33 +226,9 @@ Further security testing is required before public deployment.
 
 The application is configured for local development. The React production build has been successfully generated. Additional functional testing, security improvements and performance optimization are recommended before production deployment.
 
-## Application Screenshots
+## Future Scope
 
-The following screenshots demonstrate the main features and user interface of FloStack.
-
-### 1. Dashboard
-![FloStack Dashboard](screenshots/Dashboard.png)
-
-### 2. Transactions
-![Transactions Page](screenshots/Transactions_Page.png)
-
-### 3. Adding a Transaction
-![Adding Transaction](screenshots/Adding_Transaction.png)
-
-### 4. Savings Goals
-![Savings Goals](screenshots/Savings_goals.png)
-
-### 5. Savings Goal Records
-![Savings Goal Records](screenshots/Savings_Goal_Records.png)
-
-### 6. Reports
-![Reports Page](screenshots/Reports_Page.png)
-
-### 7. User Profile
-![Profile Page](screenshots/Profile_page.png)
-
-### 8. Settings
-![Settings Page](screenshots/Settings_Page.png)
-
-### 9. Dark Mode
-![Dark Mode](screenshots/Dark_Mode.png)
+- Monthly budget limits and spending alerts.
+- Automated transaction categorization.
+- Optional bank statement import.
+- Deployment with improved security and performance.
